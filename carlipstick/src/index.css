@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: white;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dc2626;
+  border-radius: 10px;
+}
+
+/* Premium Glow */
+
+.red-glow {
+  box-shadow:
+    0 0 15px rgba(220, 38, 38, 0.3),
+    0 0 30px rgba(220, 38, 38, 0.2);
+}
+
+.red-glow-hover:hover {
+  box-shadow:
+    0 0 20px rgba(220, 38, 38, 0.4),
+    0 0 40px rgba(220, 38, 38, 0.3);
+}
+
+/* Premium Cards */
+
+.premium-card {
+  background: #090909;
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 24px;
+  transition: all .4s ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-10px);
+  border-color: #dc2626;
+}
+
+/* Hero Glow */
+
+.hero-glow {
+  position: absolute;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(
+    circle,
+    rgba(220,38,38,.15),
+    transparent 70%
+  );
+  filter: blur(50px);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Floating Car */
+
+.floating-car {
+  animation: floatCar 4s ease-in-out infinite;
+}
+
+@keyframes floatCar {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Product Image Hover */
+
+.product-img {
+  transition: .5s ease;
+}
+
+.product-img:hover {
+  transform: scale(1.08);
+}
+
+/* Section Spacing */
+
+.section-padding {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+/* Premium Button */
+
+.primary-btn {
+  background: #dc2626;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.primary-btn:hover {
+  background: #b91c1c;
+  box-shadow:
+    0 0 20px rgba(220,38,38,.4);
+}
+
+.secondary-btn {
+  border: 1px solid white;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 14px;
+  transition: .3s;
+}
+
+.secondary-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* Gallery */
+
+.gallery-img {
+  transition: .7s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.08) rotate(1deg);
+}
+
+/* Premium Footer */
+
+.footer-bg {
+  background: linear-gradient(
+    to top,
+    #000,
+    #050505
+  );
+}
+section {
+  position: relative;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+}
+
+body {
+  background: radial-gradient(
+    circle at top,
+    rgba(220, 38, 38, 0.08),
+    #050505 40%
+  );
+}
